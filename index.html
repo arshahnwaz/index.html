@@ -1,1 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahnwaz Alam | Portfolio</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f172a;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+/* Navbar */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  padding:12px;
+  text-align:center;
+  z-index:1000;
+}
+nav a{
+  margin:0 15px;
+  color:#38bdf8;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+  color:#fff;
+}
+
+/* Hero */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  background:linear-gradient(135deg,#1e3a8a,#9333ea);
+}
+.hero h1{
+  font-size:3rem;
+}
+.hero span{
+  color:#38bdf8;
+}
+
+/* Button */
+.btn{
+  margin-top:15px;
+  padding:10px 20px;
+  background:#38bdf8;
+  color:black;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+/* Section */
+section{
+  padding:80px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+h2{
+  margin-bottom:20px;
+  border-bottom:2px solid #9333ea;
+  display:inline-block;
+}
+
+/* Cards */
+.card{
+  background:#1e293b;
+  padding:20px;
+  margin:15px 0;
+  border-radius:12px;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Skills */
+.skills span{
+  display:inline-block;
+  background:#9333ea;
+  padding:8px 12px;
+  margin:5px;
+  border-radius:20px;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+
+/* Animation */
+.hidden{
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.6s;
+}
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+  .profile{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid white;
+  margin-bottom:15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+
+  <img src="B612_20200331_172031_764.jpg" class="profile">
+  <h1>Hi, I'm <span>Shahnwaz Alam</span></h1>
+  <p>Frontend Developer | Data Scientist</p>
+  <a href="#" class="btn">Download CV</a>
+</div>
+
+<section id="about" class="hidden">
+  <h2>About Me</h2>
+  <p>I am a passionate developer skilled in frontend development and data science. I love building real-world projects and solving problems.</p>
+</section>
+
+<section id="skills" class="hidden">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+    <span>Python</span><span>Machine Learning</span>
+    <span>Data Science</span><span>Git & GitHub</span>
+    <span>MS Office</span><span>Photoshop</span><span>CorelDRAW</span>
+    <span>English Typing (50 WPM)</span>
+    <span>Hindi Typing (25 WPM)</span>
+  </div>
+</section>
+
+<section id="projects" class="hidden">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Spam Detection System</h3>
+    <p>Machine learning project using NLP and Naive Bayes.</p>
+  </div>
+
+  <div class="card">
+    <h3>YouTube Video Website</h3>
+    <p>API-based dynamic video listing.</p>
+  </div>
+
+  <div class="card">
+    <h3>College Website</h3>
+    <p>Responsive multi-page website.</p>
+  </div>
+
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Contact</h2>
+  <p>Email: mdshahnwazalam1230@gmail.com</p>
+  <p>Phone: 9135763028</p>
+</section>
+
+<footer>
+  <p>© 2026 Shahnwaz Alam</p>
+</footer>
+
+<script>
+// Scroll animation
+const elements=document.querySelectorAll('.hidden');
+window.addEventListener('scroll',()=>{
+  elements.forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight-100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
